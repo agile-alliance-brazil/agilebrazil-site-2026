@@ -45,10 +45,10 @@
               ],
               "outputHashing": "all"
             ,
-              "baseHref": "/2026/"
+              "baseHref": "/agilebrazil-site-2026/"
             },
             "development": {
-              "baseHref": "/2026/",
+              "baseHref": "/agilebrazil-site-2026/",
               "buildOptimizer": false,
               "optimization": false,
               "vendorChunk": true,

@@ -1,0 +1,2861 @@
+{
+  "version": "0.6",
+  "reqId": "0",
+  "status": "ok",
+  "sig": "493485959",
+  "table": {
+    "cols": [
+      {
+        "id": "A",
+        "label": "Dia*",
+        "type": "number",
+        "pattern": "0"
+      },
+      {
+        "id": "B",
+        "label": "Início*",
+        "type": "string"
+      },
+      {
+        "id": "C",
+        "label": "Identenficação/horário*",
+        "type": "string"
+      },
+      {
+        "id": "D",
+        "label": "Sala**",
+        "type": "string"
+      },
+      {
+        "id": "E",
+        "label": "Título",
+        "type": "string"
+      },
+      {
+        "id": "F",
+        "label": "Trilha**",
+        "type": "string"
+      },
+      {
+        "id": "G",
+        "label": "Tipo**",
+        "type": "string"
+      },
+      {
+        "id": "H",
+        "label": "Descrição",
+        "type": "string"
+      },
+      {
+        "id": "I",
+        "label": "Nome para Divulgação Palestrante 1",
+        "type": "string"
+      },
+      {
+        "id": "J",
+        "label": "Link Foto Palestrante 1",
+        "type": "string"
+      },
+      {
+        "id": "K",
+        "label": "Cargo Palestrante 1",
+        "type": "string"
+      },
+      {
+        "id": "L",
+        "label": "LinkedIn Palestrante 1",
+        "type": "string"
+      },
+      {
+        "id": "M",
+        "label": "Nome para Divulgação Palestrante 2",
+        "type": "string"
+      },
+      {
+        "id": "N",
+        "label": "Link Foto Palestrante 2",
+        "type": "string"
+      },
+      {
+        "id": "O",
+        "label": "Cargo Palestrante 2",
+        "type": "string"
+      },
+      {
+        "id": "P",
+        "label": "LinkedIn Palestrante 2",
+        "type": "string"
+      },
+      {
+        "id": "Q",
+        "label": "Capacidade",
+        "type": "string"
+      }
+    ],
+    "rows": [
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "09:00"
+          },
+          {
+            "v": "identificacao-900"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          {
+            "v": "#REF!"
+          },
+          {
+            "v": "Keynote"
+          },
+          {
+            "v": "Keynote"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "Rodrigo Toledo"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/rodrigo-de-toledo.36d01aca92ee4c38a9ba.jpg"
+          },
+          {
+            "v": "Founder"
+          },
+          {
+            "v": "https://www.linkedin.com/in/rodrigodetoledo/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "10:15"
+          },
+          {
+            "v": "identificacao-1015"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "11:00"
+          },
+          {
+            "v": "identificacao-1100-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "As transformações mais bem-sucedidas raramente acontecem por causa de um framework. Elas acontecem porque existem pessoas capazes de conectar áreas, construir confiança e mobilizar mudanças, mesmo sem autoridade formal.\n\nNesta palestra, compartilho experiências e aprendizados sobre as competências que tornam um profissional referência dentro das organizações e por que influência, conexão e colaboração são habilidades cada vez mais essenciais para liderar transformações."
+          },
+          {
+            "v": "LUANA MENDES"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_1734.e77217328ddc427aa081.jpeg"
+          },
+          {
+            "v": "Agile Coach Lead"
+          },
+          {
+            "v": "https://www.linkedin.com/in/luamendes/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "11:00"
+          },
+          {
+            "v": "identificacao-1100-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Quando tudo é prioridade, nada é realmente ágil. Nesta palestra revisitaremos um dos princípios mais esquecidos da agilidade e mostraremos como estratégia, portfólio, governança, capacidade e modelos como Run, Change e Evolve ajudam organizações a fazer menos, entregar mais valor e tomar decisões melhores."
+          },
+          {
+            "v": "JEAN MARCEL EGLES"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Bio.eb57edf566a94a7fa5e2.jpeg"
+          },
+          {
+            "v": "Head de Business Agility"
+          },
+          {
+            "v": "https://www.linkedin.com/in/jean-marcel-egles/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "11:00"
+          },
+          {
+            "v": "identificacao-1100-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "A Deloitte devolveu dinheiro ao governo australiano. Advogados de Nova York foram sancionados. O problema não foi a IA, foi confundir texto fluente com julgamento válido. Um workshop com casos reais e uma tarefa sua do início ao fim."
+          },
+          {
+            "v": "Fernando Souza"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/FernandoSouzaMSc.ba2faf578f8449e8b003.jpg"
+          },
+          {
+            "v": "CTO"
+          },
+          {
+            "v": "http://br.linkedin.com/in/fernandohsouza"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "11:30"
+          },
+          {
+            "v": "identificacao-1130-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "Convidado"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "Ravi"
+          },
+          null,
+          null,
+          null,
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "11:30"
+          },
+          {
+            "v": "identificacao-1130-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Em um cenário onde novas tecnologias surgem a cada dia, manter seu produto relevante exige mais do que um bom backlog: é preciso visão estratégica e capacidade de adaptação. Nesta palestra, vamos explorar como antecipar tendências tecnológicas e incorporá-las ao roadmap sem perder a agilidade do time.\n\nVocê aprenderá práticas para criar roadmaps dinâmicos utilizando o modelo dos Três Horizontes da McKinsey, aplicando o forecasting de forma realista para equilibrar presente e futuro sem cair na armadilha do hype. Também discutiremos como testar novas ideias com rapidez e baixo custo através de experimentos enxutos e, principalmente, como blindar suas soluções contra a obsolescência. O objetivo é transformar a incerteza tecnológica em vantagem competitiva, garantindo que seu produto não apenas sobreviva, mas lidere o mercado."
+          },
+          {
+            "v": "Camila Bouth"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/quadrada.7f22151a0b154df1a951.png"
+          },
+          {
+            "v": "Gerente de Projetos"
+          },
+          {
+            "v": "https://www.linkedin.com/in/camilabouth/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "12:00"
+          },
+          {
+            "v": "identificacao-1200-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Quem realmente deveria definir as prioridades: o cliente, o negócio ou o Product Manager? Você já ouviu da diretoria perguntas como \"Por que essa iniciativa ficou na frente da outra?\" ou \"Como sabemos que essa priorização está realmente alinhada à estratégia?\" Já tentou usar RICE ou WSJF e saiu com a sensação de que boa parte da pontuação foi um grande \"chutômetro\"?\n\nSe você é Agilista, PM ou GPM e enfrenta o desafio de equilibrar os interesses de clientes, stakeholders e produto em um cenário onde as ideias sempre superam a capacidade de entrega, esta palestra é para você.\n\nVenha conhecer um case real e totalmente replicável de priorização aplicado em um produto altamente estratégico. Você verá como estruturamos critérios objetivos e balanceados para reduzir a subjetividade, gerar confiança na alta liderança e transformar discussões políticas sobre prioridades em decisões transparentes, justificáveis e alinhadas à estratégia da organização"
+          },
+          {
+            "v": "Juliano Granadeiro"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/JulianoTeixeira.8153b20a786d42df8fe1.png"
+          },
+          {
+            "v": "Agile Coach"
+          },
+          {
+            "v": "www.linkedin.com/in/julianogranadeiro"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "12:00"
+          },
+          {
+            "v": "identificacao-1200-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "Como usar IA para prototipar rápido sem pular o alinhamento necessário para gerar contexto de qualidade e boas decisões?\n\nNa era da IA, clareza é diferencial competitivo. Quem entende bem o problema e o objetivo cria melhores prompts, protótipos e produtos.\n\nNeste workshop pocket, você vai participar do caminho completo. Do problema no post-it ao protótipo navegável. Partimos de uma dor, construímos entendimento coletivo com técnicas de Design Sprint, e transformamos esse alinhamento em um protótipo de alta fidelidade, gerado com Lovable e publicado ao vivo.\n\nTimes ainda importam. Aqui a riqueza de um bom produto nasce da combinação entre diversidade de perspectivas e velocidade da IA. Usamos práticas de Design para colocar diferentes ideias na mesa antes de qualquer prompt. Com o problema validado, o Lovable acelera a criação. Do rabisco no papel ao protótipo publicado para ser testado.\n\nAo final, você terá uma resposta prática de como construir contexto compartilhado para gerar melhores protótipos com IA. Porque bons protótipos começam antes do primeiro prompt."
+          },
+          {
+            "v": "Mayra de Souza"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/EPimentel_MayraBNF-15.572c076dd44c41a89c65.jpg"
+          },
+          {
+            "v": "Enterprise Coach & Product Manager"
+          },
+          {
+            "v": "https://www.linkedin.com/in/mayrarodriguesdesouza/"
+          },
+          {
+            "v": "Mila Orrico"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Milarostoancestral.35d41beb703c4428a227.jpeg"
+          },
+          {
+            "v": "Consultora e Product Builder"
+          },
+          {
+            "v": "https://www.linkedin.com/in/milaorrico/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "12:30"
+          },
+          {
+            "v": "identificacao-1230-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Frameworks ágeis transformaram o desenvolvimento de produtos, mas ainda não resolveram a conexão entre estratégia e execução. Conheça o case do PortoBank e como um novo modelo operacional acelerou a geração de valor por meio da gestão por fluxo, planejamento integrado e governança leve."
+          },
+          {
+            "v": "Isabel Fraga"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_5035.58790d689cec41a8a244.png"
+          },
+          {
+            "v": "Gerente de Agilidade"
+          },
+          {
+            "v": "https://www.linkedin.com/in/isabel-fraga-a1811926/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "12:30"
+          },
+          {
+            "v": "identificacao-1230-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Por que organizações que adotam Scrum, Kanban, Team Topologies e outros modelos obtêm resultados tão diferentes? Nesta palestra apresentarei um modelo de diagnóstico baseado em Rumelt, Galbraith, Kotter e Senge para identificar onde grandes transformações organizacionais perdem força entre a estratégia e a operação e como fortalecer sua sustentabilidade."
+          },
+          {
+            "v": "Wilians dos Santos Martins"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/WiliansChatGPT.566e067a0aec44579225.jpg"
+          },
+          {
+            "v": "Agilista Especialista"
+          },
+          {
+            "v": "https://www.linkedin.com/in/wiliansmartins/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "13:00"
+          },
+          {
+            "v": "identificacao-1300-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "13:00"
+          },
+          {
+            "v": "identificacao-1300-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Um método testado em operações reais para decompor processos administrativos até sua menor unidade executável — e decidir, com intenção, quem (ou o quê) deve executar cada parte do trabalho: pessoas, IA, agentes ou sistemas."
+          },
+          {
+            "v": "Leandro"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/1.BraosabertoscomfundoCinza.7702f4ede9b84600973e.png"
+          },
+          {
+            "v": "Criador do DVWAGE | Transformação Organizacional e Automação Inteligente de Operações"
+          },
+          {
+            "v": "https://www.linkedin.com/in/leandrodearaujosampaio/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "13:10"
+          },
+          {
+            "v": "identificacao-1310"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "14:35"
+          },
+          {
+            "v": "identificacao-1435-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como uma empresa de tecnologia para gestão pública utilizou gamificação, métricas ágeis e Inteligência Artificial para transformar a cultura organizacional de mais de 250 colaboradores? Conheça um case real de inovação, liderança e gestão baseada em dados que acelerou resultados e aproximou equipes."
+          },
+          {
+            "v": "Rodolfo Jordão"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/RodolfoJordo.d032906ea57d460d89c9.jpg"
+          },
+          {
+            "v": "Diretor de Produto"
+          },
+          {
+            "v": "https://www.linkedin.com/in/rodolfojordao/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "14:35"
+          },
+          {
+            "v": "identificacao-1435-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "A diretoria não quer saber quantas retrospectivas seu time rodou ou quantos post-its estão no quadro; ela quer ver resultado na última linha do balanço. Se você quer ir além do papel tradicional de Scrum Master e transformar a agilidade em um motor de eficiência real, esta palestra é para você. Venha descobrir a diferença entre o \"Agilista de Crachá\" e o \"Agilista de Valor\", aprenda a mapear dores financeiras no seu fluxo e descubra como conversar com diretores falando a língua deles: ROI, eficiência e entrega de valor."
+          },
+          {
+            "v": "Luciano Oliveira"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/1589220788689.edc6311b2f95440e8a26.jpg"
+          },
+          {
+            "v": "Agilista"
+          },
+          {
+            "v": "https://www.linkedin.com/in/lucianogo/"
+          },
+          {
+            "v": "Foca"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/20260627_104509.084c0c79f4034463860b.jpg"
+          },
+          {
+            "v": "Consultor"
+          },
+          {
+            "v": "https://www.linkedin.com/in/luizofoca/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "14:35"
+          },
+          {
+            "v": "identificacao-1435-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "A agilidade contemporânea exige mais do que processos; exige uma visão sistêmica. Neste workshop, exploraremos a convergência prática entre agilidade, Systems Thinking, criatividade humana e IA Generativa. Aprenda a transformar gargalos organizacionais em fluxos adaptativos usando a IA como parceiro de pensamento. Saia com um roteiro prático para potencializar a tomada de decisão estratégica."
+          },
+          {
+            "v": "Judith Mendoza"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/JudithPavon.d4321e3aaa9142889abb.jpeg"
+          },
+          {
+            "v": "Analista Senior de TI"
+          },
+          {
+            "v": "https://www.linkedin.com/in/judithpm/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "15:05"
+          },
+          {
+            "v": "identificacao-1501-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Toda empresa adora falar de estratégia — sobretudo quando ninguém precisa mostrar como ela sobrevive ao trimestre seguinte. Nesta palestra, vamos abrir os bastidores da Improvee e mostrar como conectamos um grande objetivo de longo prazo a OKRs trimestrais, remuneração variável, planejamento bimestral, NPS, Fit for Purpose e roadmap. Sem receita de bolo, sem agilidade de palco e sem fingir que métricas eliminam conflitos. Apenas as escolhas, tensões e dores reais de quem precisa ensinar agilidade enquanto tenta construir uma empresa ágil em um momento que a própria agilidade é questionável."
+          },
+          {
+            "v": "Anderson Hummel"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/17450973033641.6b33ea2c6d184fb892c3.jpg"
+          },
+          {
+            "v": "CEO"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andersonhummel/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "15:05"
+          },
+          {
+            "v": "identificacao-1505-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "15:35"
+          },
+          {
+            "v": "identificacao-1535-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "Convidado"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          null,
+          {
+            "v": "Dairton Bassi"
+          },
+          {
+            "v": "https://media.licdn.com/dms/image/v2/D4D03AQEkOk-Awjk9jg/profile-displayphoto-shrink_800_800/B4DZSKOjYzHcAc-/0/1737485860022?e=1793232000&v=beta&t=7jqalcHK4a7Q_w7Olqu9HJAPapTrEIPRv80rCwEz45M"
+          },
+          {
+            "v": "CEO"
+          },
+          {
+            "v": "https://www.linkedin.com/in/dairtonbassi/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "15:35"
+          },
+          {
+            "v": "identificacao-1535-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como utilizar práticas ágeis de time e em escala na gestão de processos de PD&I: o desafio de orquestrar a interdependência entre Processos, Software e Laboratórios, tratando o Processo como Produto para transformar a governança em um fluxo de valor contínuo. Se você busca agilidade organizacional que integra diferentes mundos, essa palestra é para você!"
+          },
+          {
+            "v": "Andreya Prestes"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Euembranco.ec9762c3d96643db8986.jpeg"
+          },
+          {
+            "v": "Engenheira Eletricista"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andreya-prestes-360b38b/"
+          },
+          {
+            "v": "Patricia Hajdu"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_6049.895b451302464de6a7e9.jpeg"
+          },
+          {
+            "v": "Gerente Setorial de Portfólio, Produtos e Direcionadores"
+          },
+          {
+            "v": "https://www.linkedin.com/in/patriciahajdu?utm_source=share_via&utm_content=profile&utm_medium=member_ios"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "16:05"
+          },
+          {
+            "v": "identificacao-1545"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "16:30"
+          },
+          {
+            "v": "identificacao-1635"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          {
+            "v": "Keynote Internacional - Manuel Pais"
+          },
+          {
+            "v": "Keynote"
+          },
+          {
+            "v": "Keynote"
+          },
+          null,
+          {
+            "v": "Manuel Pais"
+          },
+          {
+            "v": "https://media.licdn.com/dms/image/v2/C4E03AQHo1bo_p1MuRw/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1516245588850?e=1792022400&v=beta&t=jrXOyLsxIdFtDhU2rCf4U_3lUfSH4fMpu3Wc8FzMtq4"
+          },
+          null,
+          {
+            "v": "https://www.linkedin.com/in/manuelpais/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "17:30"
+          },
+          {
+            "v": "identificacao-1730-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Construí um copiloto baseado na minha própria forma de trabalhar como gerente de projetos. Descobri que a maior contribuição da IA não foi fazer meu trabalho mais rápido, mas mudar completamente qual passou a ser o meu trabalho."
+          },
+          {
+            "v": "Luiz Eduardo Labriola"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/LUIZ30.b1fb2f299b42433295b9.jpg"
+          },
+          {
+            "v": "Delivery Manager"
+          },
+          {
+            "v": "https://www.linkedin.com/in/luizeduardolabriola/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "17:30"
+          },
+          {
+            "v": "identificacao-1730-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como diagnosticar a maturidade de uma estrutura com 2.500 pessoas e alavancar iniciativas de melhoria cross-estrutura? Neste case, descubra como rompemos a dependência de especialistas ao descentralizar o assessment ágil, com foco estrito nas práticas de gestão de fluxo]. Mostraremos como utilizamos a IA para escalar a construção da plataforma, garantindo a cada nível hierárquico o acesso à visão consolidada e estratégica de suas respectivas áreas."
+          },
+          {
+            "v": "Reinaldo Yoshio Simizu"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/fotoevento.13616c4a1b0347a1bcbc.jpg"
+          },
+          {
+            "v": "Agile Specialist"
+          },
+          {
+            "v": "linkedin.com/in/reinaldo-simizu"
+          },
+          {
+            "v": "Raul Almeida"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/raulfoto.9f4b53d6755045229035.jpg"
+          },
+          {
+            "v": "Agile Specialist"
+          },
+          {
+            "v": "https://www.linkedin.com/in/raulalves1"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "17:30"
+          },
+          {
+            "v": "identificacao-1730-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "Como desenvolver competências, ampliar autonomia e acelerar o aprendizado sem comprometer a entrega? Neste workshop 100% vivencial, você conhecerá o Delegation Board, uma abordagem visual inspirada no Delegation Poker para tornar visíveis conhecimentos críticos, identificar lacunas de desenvolvimento e construir planos de evolução baseados em baby steps. Saia com um método prático e replicável para fortalecer lideranças, desenvolver equipes e construir organizações mais adaptativas e resilientes."
+          },
+          {
+            "v": "Fernando Santana"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Perfil.ae0ea92b1aa84f6db514.png"
+          },
+          {
+            "v": "Consultor"
+          },
+          {
+            "v": "https://www.linkedin.com/in/fdsantana"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "18:00"
+          },
+          {
+            "v": "identificacao-1800-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Um caso real sobre transformar o caminho entre demanda e produção em um fluxo auditável, acionado por eventos e assistido por agentes de IA — com QA automático, limites de autonomia e gates humanos onde a\n  decisão importa."
+          },
+          {
+            "v": "Alan Oliveira"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/foto_alan2.51b0bad8ef034b05b2ea.jpeg"
+          },
+          {
+            "v": "Ai Agile Champion"
+          },
+          {
+            "v": "https://www.linkedin.com/in/alan-oliveira-6b9aa715/"
+          },
+          {
+            "v": "Andre Molero"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Andremolero.918dd8e488ca4f2b8aa2.jpg"
+          },
+          {
+            "v": "Agile"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andremolero/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "18:00"
+          },
+          {
+            "v": "identificacao-1800-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como conectar estratégia e operação em uma indústria farmacêutica altamente regulamentada? Compartilharemos uma experiência prática de implementação de OKRs que aproximou liderança e equipes, transformou grandes iniciativas em entregas incrementais de valor e gerou resultados expressivos em qualidade, estabilidade operacional e eficiência."
+          },
+          {
+            "v": "Amanda Andrade"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Amanda.4393137cd4724f64a61d.png"
+          },
+          {
+            "v": "Agile Coach"
+          },
+          {
+            "v": "https://www.linkedin.com/in/amandaafonseca/"
+          },
+          {
+            "v": "Aline Narducci"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Aline.dd8dc0e87682460c8c86.png"
+          },
+          {
+            "v": "Associate Director"
+          },
+          {
+            "v": "https://www.linkedin.com/in/alinenarducci/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "18:30"
+          },
+          {
+            "v": "identificacao-1830-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "Patrocinador"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          null,
+          {
+            "v": "Cristiano Gomes"
+          },
+          null,
+          {
+            "v": "Fundador e CEO"
+          },
+          null,
+          {
+            "v": "Jose JR"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/JoseJR.79f824e3486446868b84.png"
+          },
+          {
+            "v": "Strategy to Execution & Head of Partnerships Americas"
+          },
+          {
+            "v": "https://www.linkedin.com/in/realjosejr/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "18:30"
+          },
+          {
+            "v": "identificacao-1830-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Se o agilista morreu, o que sobrou da agilidade? Esta palestra revisita a origem do movimento e mostra, com dados, que a resposta nunca dependeu de um cargo dedicado. A partir de um raio-x nos próprios signatários do Manifesto e de um case real em andamento, chegamos a uma tese direta: agilidade não acabou, ela mudou de endereço. Para quem está cansado de cerimônias sem impacto e quer voltar a resolver problemas reais de negócio."
+          },
+          {
+            "v": "Alisson Fernandes"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/foto2a.97e738a900094b57bf67.jpg"
+          },
+          {
+            "v": "Diretor Executivo"
+          },
+          {
+            "v": "https://www.linkedin.com/in/alissondf/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 12.0,
+            "f": "12"
+          },
+          {
+            "v": "19:00"
+          },
+          {
+            "v": "identificacao-1840"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "09:00"
+          },
+          {
+            "v": "identificacao-900"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "Keynote"
+          },
+          {
+            "v": "Keynote"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "Annelise Gripp"
+          },
+          {
+            "v": "https://media.licdn.com/dms/image/v2/D4D03AQGBrq2eXxqiYg/profile-displayphoto-shrink_400_400/profile-displayphoto-shrink_400_400/0/1672706506986?e=1793232000&v=beta&t=YJcudVCOyZpqAeQqdigMYRcc9jWKzeQVraJqibbHbKA"
+          },
+          null,
+          {
+            "v": "https://www.linkedin.com/in/annelisegripp/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "10:15"
+          },
+          {
+            "v": "identificacao-1015"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "10:45"
+          },
+          {
+            "v": "identificacao-1045-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Sente que a sopa de letrinhas da área de produto (Analista, PO, PM, Especialista) mais confunde do que ajuda a entender sua própria carreira? Afinal, no dia a dia, todos compartilham a responsabilidade de Product Owner em diferentes escalas.\n\nBaseada no artigo do palestrante para a Scrum.org, esta palestra vem para simplificar. Vamos desmistificar os títulos de mercado e apresentar de forma clara o que cada profissional de produto entrega em termos de execução, escopo e autonomia em cada nível. Venha entender em qual estágio da jornada você está e receba um mapa simples para acelerar seu crescimento profissional!"
+          },
+          {
+            "v": "Matheus Reis"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/MatheusReis.d7915d76bc9f4ea19d66.jpg"
+          },
+          {
+            "v": "Founder | Professional Scrum Trainer"
+          },
+          {
+            "v": "https://www.linkedin.com/in/matheusreisg"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "10:45"
+          },
+          {
+            "v": "identificacao-1045-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "Como garantir que a AI gere valor real e estratégico para o seu negócio sem perder o toque humano? ?? Workshop prático e mão na massa com um canvas visual projetado para alinhar a adoção da IA aos objetivos da sua empresa."
+          },
+          {
+            "v": "Davi Fontebasso Marques de Almeida (DaviFMA)"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_5958_Original.5879144b241d410aafe8.JPG"
+          },
+          {
+            "v": "Agilista e Gerente de Produto"
+          },
+          {
+            "v": "https://www.linkedin.com/in/davifma/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "11:15"
+          },
+          {
+            "v": "identificacao-1115-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "O Gartner perguntou a 700 CIOs como seria o trabalho de TI em 2030. A\nresposta mais desconfortável não foi sobre o que a IA vai fazer — foi que 0%\ndo trabalho será feito sem ela. \nA maioria das organizações ainda trata IA como projeto no roadmap. Enquanto\nisso, acumula uma dívida que ninguém está medindo: a dívida de operating\nmodel.\nUma conversa sobre o que muda no papel de quem lidera entrega quando a IA\ndeixa de ser pauta de inovação e vira infraestrutura de decisão. Com\nframework aplicável, não com previsão de futuro."
+          },
+          {
+            "v": "Andre Luiz Costa"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_6711.91bfb49f0e6a4bb38464.PNG"
+          },
+          {
+            "v": "Release Train Engineer & Transition to Sustainment Lead"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andrelmcosta"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "11:15"
+          },
+          {
+            "v": "identificacao-1115-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Quantas vezes você já viu um Roadmap virar um Cronograma engessado, ou o time se perder em entregas sem entender o destino final? O segredo não é escolher um deles, mas saber calibrar o seu GPS de Produto. Nesta palestra, vamos pegar a estrada e entender como o Roadmap (nosso destino), o Release Plan (nossas paradas) e o Cronograma (nosso itinerário) coexistirem sem causar um acidente de percurso. Venha descobrir como desenhar essas três visões e como apresentar o artefato certo para o público certo — do time de engenharia à diretoria."
+          },
+          {
+            "v": "Luciano Oliveira"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/1589220788689.edc6311b2f95440e8a26.jpg"
+          },
+          {
+            "v": "Agilista"
+          },
+          {
+            "v": "https://www.linkedin.com/in/lucianogo/"
+          },
+          {
+            "v": "Andre Cipolini"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/1705015615234.f3ada418528a4f63b9bc.jpg"
+          },
+          {
+            "v": "Agilista"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andrecipolini/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "11:45"
+          },
+          {
+            "v": "identificacao-1145-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Seu time entrega mais do que nunca. Mas o valor não acompanha. E se o problema não for a IA? E se o gargalo tiver mudado de lugar? Nesta palestra, Thais Gloria apresenta uma hipótese provocadora sobre a próxima evolução da Agilidade: quando produzir deixa de ser a parte mais difícil, e papéis, métricas, liderança e governança também precisam evoluir. Não é uma palestra sobre ferramentas. É uma conversa sobre a pergunta que pode definir o próximo capítulo da Agilidade."
+          },
+          {
+            "v": "Thais Gloria"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/sharedimage.a859291f267041cab865.jpg"
+          },
+          {
+            "v": "Gerente de Business Agility"
+          },
+          {
+            "v": "https://www.linkedin.com/in/thaisgloria/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "11:45"
+          },
+          {
+            "v": "identificacao-1145-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como construir capacidade de inovação em uma área corporativa altamente técnica, regulada e orientada por compromissos estratégicos? A partir da implantação do Laboratório de Inovação em Saúde (LISA) da Petrobras, esta palestra compartilha aprendizados sobre governança, priorização, geração de valor e experimentação em contexto real. Mais do que um relato sobre um laboratório, é uma reflexão sobre como organizações aprendem a inovar quando precisam conciliar descoberta, expectativas de entrega e transformação cultural."
+          },
+          {
+            "v": "Fernanda Monsores"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Fernanda2.71b2c0f2d3cc4d78ac74.jpg"
+          },
+          {
+            "v": "Profissional Sênior"
+          },
+          {
+            "v": "linkedin.com/in/fernanda-monsores"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "12:00"
+          },
+          {
+            "v": "identificacao-1200-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "Muitos OKRs fracassam antes mesmo de serem escritos. Neste workshop, você assumirá o papel de Business Owner para estruturar uma iniciativa de negócio com o Business Strategy Canvas, conectando resultados, capacidades, recursos e geração de valor. Durante a prática, um agente de IA atuará como Agile Business Coach, desafiando suas escolhas e apoiando a construção de uma hipótese estratégica mais coerente."
+          },
+          {
+            "v": "Luiz C. Parzianello"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/LuizParzianello_512x512.6e2fff32f5b046aab2d7.jpg"
+          },
+          {
+            "v": "Diretor"
+          },
+          {
+            "v": "https://www.linkedin.com/in/luizparzianello/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "12:15"
+          },
+          {
+            "v": "identificacao-1215-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Sua empresa tem OKRs?\n\nOu apenas uma lista de indicadores que alguém preenche uma vez por trimestre?\n\nNesta palestra vamos discutir um problema que poucas organizações admitem: o desafio não é implementar OKRs, mas impedir que eles percam relevância.\n\nCompartilharemos aprendizados, erros e dilemas encontrados na adoção da prática, mostrando como pequenas decisões, como transformar tudo em KPI, abandonar os check-ins ou criar objetivos que não influenciam decisões, fazem com que uma ferramenta criada para conectar estratégia e execução se torne apenas mais um ritual corporativo.\n\nSe você já participou de reuniões em que ninguém lembrava quais eram os OKRs do time, essa conversa provavelmente é para você."
+          },
+          {
+            "v": "Thayna Sousa"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Thayna.8f69902571a84191b695.jpeg"
+          },
+          {
+            "v": "Gerente de Processos Ágeis"
+          },
+          {
+            "v": "https://www.linkedin.com/in/thayna-mesquita-5365926b/"
+          },
+          {
+            "v": "Alex Rocha"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/AlexRocha.3278856921634382b65b.jpg"
+          },
+          {
+            "v": "Portfolio Manager"
+          },
+          {
+            "v": "https://www.linkedin.com/in/alexmachadodarocha/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "12:15"
+          },
+          {
+            "v": "identificacao-1215-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "E se o maior problema do seu produto não fosse a tecnologia, mas a forma como as decisões são tomadas? Nesta palestra, você será convidado a repensar o conceito de foco no cliente e descobrir por que produtos de sucesso não nascem de listas de requisitos, mas da compreensão profunda das necessidades das pessoas. Por meio de experiências reais, reflexões e exemplos práticos, vamos explorar como conectar estratégia, descoberta e execução para criar soluções que geram valor de verdade. Afinal, clientes não compram funcionalidades. Compram soluções para seus problemas."
+          },
+          {
+            "v": "Italo Oliveira"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/italo.bb015c3ea5b8436a9ed3.jpeg"
+          },
+          {
+            "v": "Produto (Product Manager, Product Owner, UX, etc)"
+          },
+          {
+            "v": "https://www.linkedin.com/in/italo-r-oliveira/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "12:45"
+          },
+          {
+            "v": "identificacao-1245-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como validar um modelo de negócio e rodar um software de gestão onde o transporte depende das marés e a internet falha? Venha conhecer este case real do Pará, onde aplicamos os fundamentos da agilidade para transformar a gestão de vendas e a operação logística de associações de comerciantes em ilhas da região Norte. Uma história real de Product Discovery e validação de MVP em cenários extremos, provando que a transformação digital gera eficiência onde os frameworks tradicionais não chegam prontos."
+          },
+          {
+            "v": "Rachel E"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/20240621135256017-RacheldeDeus.9cb66946710b405ebd5e.jpeg"
+          },
+          {
+            "v": "GERENTE DE PROGETOS E PRODUTOS"
+          },
+          {
+            "v": "www.linkedin.com/in/rachel-espindola"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "12:45"
+          },
+          {
+            "v": "identificacao-1245-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como criar roadmaps que realmente ajudam times e clientes a tomar melhores decisões ao invés de serem apenas planos bonitos no papel?\n\nNesta palestra, apresento o NORTE: um framework estratégico para roadmaps vivos, criado a partir de mais de 10 anos liderando times, produtos e iniciativas de transformação. A proposta é mostrar como roadmaps podem ser poderosas ferramentas de entrega de valor, comunicação e alinhamento estratégico para clientes, liderança e times."
+          },
+          {
+            "v": "Priscila Wollmann"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_3171.f72bcccbcfcf4728ba9a.jpg"
+          },
+          {
+            "v": "Portifolio Manager"
+          },
+          {
+            "v": "www.linkedin.com/in/priscila-wollmann"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "13:10"
+          },
+          {
+            "v": "identificacao-1310"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "14:20"
+          },
+          {
+            "v": "identificacao-1420-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Toda empresa acredita que o problema está na execução. E se o erro estiver muito antes disso? Nesta palestra, Jose JR revela os padrões que fazem estratégias fracassarem, mesmo quando as equipes trabalham cada vez mais. Uma reflexão provocativa sobre foco, alinhamento e como transformar estratégia em resultados reais."
+          },
+          {
+            "v": "Jose JR"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/JoseJR.79f824e3486446868b84.png"
+          },
+          {
+            "v": "Strategy to Execution & Head of Partnerships Americas"
+          },
+          {
+            "v": "https://www.linkedin.com/in/realjosejr/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "14:20"
+          },
+          {
+            "v": "identificacao-1420-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "PFC"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "O que a IA faz é inteligência. O que você faz com o resultado é julgamento. Essa distinção está desaparecendo nos times de produto — e ninguém está contando. Esta palestra mostra o que separa PMs que performam com IA dos que estão sendo engolidos por ela. Spoiler: não é a ferramenta. É onde eles ainda confiam no próprio julgamento."
+          },
+          {
+            "v": "Pedro Morita"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/DSCF4258_ajustado_01.45256c7cb1fa46a18456.png"
+          },
+          {
+            "v": "Head Product Growth"
+          },
+          {
+            "v": "https://www.linkedin.com/in/pedromorita/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "14:20"
+          },
+          {
+            "v": "identificacao-1420-3"
+          },
+          {
+            "v": "Sala - Cataratas do Iguaçu"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Workshop 70"
+          },
+          {
+            "v": "Toda empresa quer se transformar, mas poucas conseguem conectar estratégia, liderança e execução. Neste workshop imersivo, você enfrentará desafios reais de transformação organizacional, tomará decisões sob pressão, lidará com resistência à mudança e construirá um plano estratégico para gerar resultados sustentáveis. Uma experiência prática para líderes que desejam conduzir mudanças em um mundo cada vez mais complexo e impulsionado por IA."
+          },
+          {
+            "v": "ALAN MENDES"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/fotoperfilalanmendes.603e5bbe4598418cbc43.jpg"
+          },
+          {
+            "v": "Manager de Arquitetura, DevOps e Produtos Digitais"
+          },
+          {
+            "v": "https://www.linkedin.com/in/alanmendes/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "14:50"
+          },
+          {
+            "v": "identificacao-1450-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "ScrumMasters e Agile Coaches acumulam aprendizado valioso a cada time, mas raramente o registram de forma estruturada. Nesta palestra interativa, mostro o que é um Second Brain, como construí-lo na prática e o passo a passo para transformar sua experiência dispersa em um sistema vivo de aprendizado contínuo."
+          },
+          {
+            "v": "Marcos Garrido"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/B9039882-0D3E-42DE-8B8B-E6CF27FBEC7F-1620-0000038AD0CE24C9.96d9709ac4034e389ac1.JPG"
+          },
+          {
+            "v": "Founder"
+          },
+          {
+            "v": "https://www.linkedin.com/in/mgarridobr/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "14:50"
+          },
+          {
+            "v": "identificacao-1450-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Uma história real sobre como os princípios da Agilidade foram além do trabalho e se tornaram fundamentais para enfrentar o câncer de mama com adaptação, resiliência, propósito e aprendizado contínuo."
+          },
+          {
+            "v": "ANALICE FERREIRA SUEHTT NOGUEIRA"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/IMG_5546.24422c5827cd4931abc9.jpg"
+          },
+          {
+            "v": "Especialista em Agilidade"
+          },
+          {
+            "v": "https://www.linkedin.com/in/analice-suehtt-6060b415/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "15:30"
+          },
+          {
+            "v": "identificacao-1530-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "RA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Como evoluir a cultura de melhoria continua, evoluir para agentes de IA e manter o pé nas raizes das agilidade e kaizen.\n30 pessoas sem background técnico construíram agentes de IA multiagente em 2 dias. \nO que aconteceu quando aplicamos na vida real, cultura, experimentação, aceitação das falhas.\nAI aplicada no dia a dia para Agile Masters e Agile Coachs e o que isso ensina sobre avaliar output de IA."
+          },
+          {
+            "v": "Rafael Machado"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Foto-Rafa1.01e2668e69694504aede.jpeg"
+          },
+          {
+            "v": "Coordenador de Agilidade"
+          },
+          {
+            "v": "https://www.linkedin.com/in/rafael-machado11/"
+          },
+          {
+            "v": "Andre Molero"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/Andremolero.918dd8e488ca4f2b8aa2.jpg"
+          },
+          {
+            "v": "Agile"
+          },
+          {
+            "v": "https://www.linkedin.com/in/andremolero/"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "15:30"
+          },
+          {
+            "v": "identificacao-1530-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "FA"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "A IA está mudando muito mais do que nossas ferramentas. Está mudando a forma como aprendemos, decidimos e lideramos.\n\nInspirada no livro Vida 3.0, esta palestra propõe uma reflexão sobre um dos maiores desafios da atualidade: como continuar desenvolvendo pessoas quando a Inteligência Artificial já executa parte das tarefas que antes eram responsáveis por formar profissionais.\n\nSem hype, sem promessas milagrosas e baseada em experiências reais, a sessão convida líderes, agilistas e profissionais de tecnologia a discutirem uma pergunta que ainda não tem resposta: quem estamos nos tornando na era da IA?"
+          },
+          {
+            "v": "Ana Carolina Freitas"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/9e810332-8103-4d8e-9326-5d33472c7720_20250325_092436_0000.b8b2a151b53b41889963.jpg"
+          },
+          {
+            "v": "Engineering & Product Manager"
+          },
+          {
+            "v": "https://www.linkedin.com/in/carolmartinsfreitas/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "16:00"
+          },
+          {
+            "v": "identificacao-1600-1"
+          },
+          {
+            "v": "Sala - Brasil"
+          },
+          null,
+          {
+            "v": "Patrocinador"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          null,
+          {
+            "v": "Fernanda Vieira"
+          },
+          null,
+          {
+            "v": "Diretora de Engenharia"
+          },
+          null,
+          {
+            "v": "Rafael Cáceres"
+          },
+          null,
+          {
+            "v": "CEO & Consultor"
+          },
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "16:00"
+          },
+          {
+            "v": "identificacao-1600-2"
+          },
+          {
+            "v": "Sala - Tríplice Fronteira"
+          },
+          null,
+          {
+            "v": "LEGM"
+          },
+          {
+            "v": "Palestra 30"
+          },
+          {
+            "v": "Você trataria um paciente sem fazer um diagnóstico? Então por que fazemos isso com nossos times? Nesta palestra, você conhecerá um método estruturado para investigar problemas organizacionais, identificar suas causas e construir planos de ação mais assertivos. Menos achismo, mais evidências para transformar a forma como você conduz melhorias em equipes de tecnologia."
+          },
+          {
+            "v": "Ana Mano"
+          },
+          {
+            "v": "https://static.even3.com/formulario-inscricao/AnaBeatrizManoProjectManagerProductManagerAnalistadeprojetosGerentedeprojetosAgilecoach2.88ea5cf77656437da3fe.JPG"
+          },
+          {
+            "v": "Agile Coach"
+          },
+          {
+            "v": "https://www.linkedin.com/in/anabeatrizmano/"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": "-"
+          },
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "16:30"
+          },
+          {
+            "v": "identificacao-1630"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      },
+      {
+        "c": [
+          {
+            "v": 13.0,
+            "f": "13"
+          },
+          {
+            "v": "17:00"
+          },
+          {
+            "v": "identificacao-1700"
+          },
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          {
+            "v": null
+          }
+        ]
+      }
+    ],
+    "parsedNumHeaders": 1
+  }
+}

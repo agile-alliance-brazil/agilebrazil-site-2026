@@ -79,13 +79,12 @@ export class ProgramComponent{
     this.hasError = false;
     // const url = 'https://docs.google.com/spreadsheets/d/1n8AK2Pp4CbYo1A6V4431wGjTcXYjw4Dqi57khjqaqvQ/gviz/tq?tqx=out:json';
     // const url = 'https://docs.google.com/spreadsheets/d/1SuK4-m73A1J4sD67EbGBysoMx3XTuegytSviXqS3Z4A/gviz/tq?tqx=out:json';
-    const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_2026.php';
+    // const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_2026.php';
+    // Snapshot local da resposta da URL acima (JSON gviz da planilha), servido junto com o site
+    const url = 'assets/data/programacao-2026.json';
 
-    this.http.get(url, { responseType: 'text' }).subscribe({
-      next: (responseText) => {
-        const jsonString = responseText.slice(responseText.indexOf('setResponse(') + 'setResponse('.length, responseText.lastIndexOf(')'));
-        const responseJSON = JSON.parse(jsonString);
-
+    this.http.get<any>(url).subscribe({
+      next: (responseJSON) => {
         this.processarDadosPlanilha(responseJSON.table.rows);
         this.isLoading = false;
       },
@@ -100,15 +99,13 @@ export class ProgramComponent{
   }
 
   iniciarProgramacaoComunidade(): void {
-    // TODO: substituir pela URL do proxy da planilha de programação da Sala Ponte da Amizade
     // const url = 'https://docs.google.com/spreadsheets/d/1DwFxCadmrpsm8sy_sHcG_zikrDyOzVTS0QotCGriZxY/gviz/tq?tqx=out:json';
-    const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_2026_comunidade_programacao.php';
+    // const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_2026_comunidade_programacao.php';
+    // Snapshot local da resposta da URL acima (JSON gviz da planilha), servido junto com o site
+    const url = 'assets/data/programacao-comunidade-2026.json';
 
-    this.http.get(url, { responseType: 'text' }).subscribe({
-      next: (responseText) => {
-        const jsonString = responseText.slice(responseText.indexOf('setResponse(') + 'setResponse('.length, responseText.lastIndexOf(')'));
-        const responseJSON = JSON.parse(jsonString);
-
+    this.http.get<any>(url).subscribe({
+      next: (responseJSON) => {
         this.processarDadosPlanilhaComunidade(responseJSON.table.rows);
       },
       error: (err) => {

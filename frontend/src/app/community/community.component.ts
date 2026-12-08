@@ -31,13 +31,12 @@ export class CommunityComponent implements OnInit {
     this.hasError = false;
 
     // const url = 'https://docs.google.com/spreadsheets/d/1O4vXWQXyYHGoZuGwu4R-GOYEw3gPml6iJHEUbQcVJMI/gviz/tq?tqx=out:json';
-    const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_comunidade.php';
+    // const url = 'https://insc.faculdadefacit.edu.br/agile_brazil_comunidade.php';
+    // Snapshot local da resposta da URL acima (JSON gviz da planilha), servido junto com o site
+    const url = 'assets/data/comunidades-2026.json';
 
-    this.http.get(url, { responseType: 'text' }).subscribe({
-      next: (responseText) => {
-        const jsonString = responseText.slice(responseText.indexOf('setResponse(') + 'setResponse('.length, responseText.lastIndexOf(')'));
-        const responseJSON = JSON.parse(jsonString);
-
+    this.http.get<any>(url).subscribe({
+      next: (responseJSON) => {
         this.processarDadosPlanilha(responseJSON.table.rows);
         this.isLoading = false;
       },

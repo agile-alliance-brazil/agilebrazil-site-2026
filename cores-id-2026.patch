@@ -1,0 +1,442 @@
+diff --git a/frontend/src/app/alter-program/alter-program.component.html b/frontend/src/app/alter-program/alter-program.component.html
+index a90ef05..6bdf148 100644
+--- a/frontend/src/app/alter-program/alter-program.component.html
++++ b/frontend/src/app/alter-program/alter-program.component.html
+@@ -3,12 +3,12 @@
+     <ul class="actions special">
+         <li>
+             <div class="button primary"
+-                [ngStyle]="{'background-color': '#063676'}"
++                [ngStyle]="{'background-color': 'var(--ab-azul)'}"
+                 (click)="atualizarProgramacao()">Atualizar Programação</div>
+         </li>
+          <li>
+             <div class="button primary"
+-                [ngStyle]="{'background-color': '#063676'}"
++                [ngStyle]="{'background-color': 'var(--ab-azul)'}"
+                 (click)="atualizarComunidade()">Atualizar Comunidades</div>
+         </li>
+     </ul>
+diff --git a/frontend/src/app/app.component.css b/frontend/src/app/app.component.css
+index 7332955..85a346d 100644
+--- a/frontend/src/app/app.component.css
++++ b/frontend/src/app/app.component.css
+@@ -1,5 +1,5 @@
+ .site-header {
+-    background: #010E9B;
++    background: var(--ab-azul);
+ }
+ 
+ .padding-site-content {
+diff --git a/frontend/src/app/code-of-conduct/code-of-conduct.component.scss b/frontend/src/app/code-of-conduct/code-of-conduct.component.scss
+index fc03957..677f00b 100644
+--- a/frontend/src/app/code-of-conduct/code-of-conduct.component.scss
++++ b/frontend/src/app/code-of-conduct/code-of-conduct.component.scss
+@@ -21,7 +21,7 @@
+ .heading.major {
+     text-align: center;
+     border-bottom: solid 1px;
+-    border-color: #010E9B87;
++    border-color: #2F1CE887;
+     padding-bottom: 7px;
+     width: 70%;
+     margin: auto;
+diff --git a/frontend/src/app/community/community.component.scss b/frontend/src/app/community/community.component.scss
+index a8f9e28..5ebfa02 100644
+--- a/frontend/src/app/community/community.component.scss
++++ b/frontend/src/app/community/community.component.scss
+@@ -22,8 +22,8 @@ ul.icons li .icon {
+     transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+     background-color: transparent;
+     border-radius: 100%;
+-    box-shadow: inset 0 0 0 1px #010E9B;
+-    color: #010E9B;
++    box-shadow: inset 0 0 0 1px var(--ab-azul);
++    color: var(--ab-azul);
+     display: block;
+     font-size: 1.25rem;
+     font-weight: 400;
+@@ -48,7 +48,7 @@ ul.icons li .icon {
+ }
+ 
+ .hastag-speakers.tecnologia {
+-    background-color: #004AAD !important;
++    background-color: var(--ab-azul) !important;
+ }
+ 
+ .hastag-speakers.produto {
+@@ -138,7 +138,8 @@ ul.icons.hastag {
+ .image-keynotes:hover .text-comunidade-flow {
+     display: block;
+     position: absolute;
+-    background-color: #f2a65d;
++    background-color: var(--ab-verde);
++    color: var(--ab-azul-escuro);
+     padding: 10px;
+     border-radius: 30px;
+     box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+@@ -315,14 +316,14 @@ ul.icons li .icon {
+ }
+ 
+ .popup-actions .btn-proposals {
+-    background: #f7a600;
+-    color: #000 !important;
++    background: var(--ab-azul);
++    color: #fff !important;
+     border: none;
+ 
+     &:hover {
+-        background: #e09600;
++        background: var(--ab-azul-escuro);
+         transform: translateY(-2px);
+-        box-shadow: 0 4px 12px rgba(247, 166, 0, 0.3);
++        box-shadow: 0 4px 12px rgba(47, 28, 232, 0.3);
+     }
+ }
+ 
+diff --git a/frontend/src/app/footer/footer.component.scss b/frontend/src/app/footer/footer.component.scss
+index 1fdbbfa..6584a99 100644
+--- a/frontend/src/app/footer/footer.component.scss
++++ b/frontend/src/app/footer/footer.component.scss
+@@ -1,5 +1,5 @@
+ .site-footer {
+-    background: #010E9B;
++    background: var(--ab-azul);
+     /* blue background */
+     color: #fff;
+     padding: 32px 16px;
+@@ -220,14 +220,14 @@ ul.icons li a {
+ }
+ 
+ .popup-actions .btn-proposals {
+-    background: #f7a600;
+-    color: #000 !important;
++    background: var(--ab-azul);
++    color: #fff !important;
+     border: none;
+ 
+     &:hover {
+-        background: #e09600;
++        background: var(--ab-azul-escuro);
+         transform: translateY(-2px);
+-        box-shadow: 0 4px 12px rgba(247, 166, 0, 0.3);
++        box-shadow: 0 4px 12px rgba(47, 28, 232, 0.3);
+     }
+ }
+ 
+@@ -269,7 +269,7 @@ ul.icons li a {
+ .patrocinadores p {
+     text-align: center !important;
+     font-size: 20px;
+-    color: #010E9B;
++    color: var(--ab-azul);
+ }
+ 
+ .patrocinadores div {
+@@ -281,15 +281,15 @@ ul.icons li a {
+ 
+ h2 {
+   margin-bottom: 12px;
+-  color: #010E9B;
++  color: var(--ab-azul);
+ }
+ 
+ h1 {
+   margin-bottom: 30px;
+-  color: #010E9B;
++  color: var(--ab-azul);
+ }
+ 
+ h3 {
+   margin-bottom: 20px;
+-  color: #010E9B;
++  color: var(--ab-azul);
+ }
+\ No newline at end of file
+diff --git a/frontend/src/app/home/home.component.html b/frontend/src/app/home/home.component.html
+index 48fc8dd..f321a76 100644
+--- a/frontend/src/app/home/home.component.html
++++ b/frontend/src/app/home/home.component.html
+@@ -1,6 +1,6 @@
+ <section id="banner">
+   <div class="back-banner" style="
+-  background-color: #00008b;
++  background-color: var(--ab-azul);
+   display: block;
+   position: absolute;
+   width: 100%;
+diff --git a/frontend/src/app/home/home.component.scss b/frontend/src/app/home/home.component.scss
+index 63e7f0e..a8078b0 100644
+--- a/frontend/src/app/home/home.component.scss
++++ b/frontend/src/app/home/home.component.scss
+@@ -55,7 +55,7 @@ p {
+ .heading {
+   font-size: 1.5em;
+   margin-bottom: 12px;
+-  color: #010E9B;
++  color: var(--ab-azul);
+ }
+ 
+ #protocolos .spotlights>* {
+@@ -301,14 +301,14 @@ p {
+ }
+ 
+ .popup-actions .btn-proposals {
+-  background: #f7a600;
+-  color: #000 !important;
++  background: var(--ab-azul);
++  color: #fff !important;
+   border: none;
+ 
+   &:hover {
+-    background: #e09600;
++    background: var(--ab-azul-escuro);
+     transform: translateY(-2px);
+-    box-shadow: 0 4px 12px rgba(247, 166, 0, 0.3);
++    box-shadow: 0 4px 12px rgba(47, 28, 232, 0.3);
+   }
+ }
+ 
+@@ -354,8 +354,8 @@ ul.icons li .icon {
+   transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+   background-color: transparent;
+   border-radius: 100%;
+-  box-shadow: inset 0 0 0 1px #010E9B;
+-  color: #010E9B;
++  box-shadow: inset 0 0 0 1px var(--ab-azul);
++  color: var(--ab-azul);
+   display: block;
+   font-size: 1.25rem;
+   font-weight: 400;
+diff --git a/frontend/src/app/inclusion/inclusion.component.html b/frontend/src/app/inclusion/inclusion.component.html
+index 0427fca..0406482 100644
+--- a/frontend/src/app/inclusion/inclusion.component.html
++++ b/frontend/src/app/inclusion/inclusion.component.html
+@@ -1,6 +1,6 @@
+ <section id="banner" style="background-image: url(/2026/assets/images/diversidade-2025.webp);">
+   <div class="back-banner" style="
+-  background-color: #00008b;
++  background-color: var(--ab-azul);
+   display: block;
+   position: absolute;
+   width: 100%;
+diff --git a/frontend/src/app/nav-menu/nav-menu.component.html b/frontend/src/app/nav-menu/nav-menu.component.html
+index 17e5d5e..4bb8962 100644
+--- a/frontend/src/app/nav-menu/nav-menu.component.html
++++ b/frontend/src/app/nav-menu/nav-menu.component.html
+@@ -2,10 +2,10 @@
+  <div style="display: flex;">
+          <div class="nav-bar">
+     <ul  class="links">
+-      <li><a routerLink="/inscricao">Inscrição</a></li>
+-      <li><a routerLink="/programa">Programação</a></li>
+-      <li><a routerLink="/palestrantes">Palestrantes</a></li>
+-      <li><a routerLink="/comunidades">Comunidades</a></li>
++      <li><a routerLink="/inscricao" routerLinkActive="active">Inscrição</a></li>
++      <li><a routerLink="/programa" routerLinkActive="active">Programação</a></li>
++      <li><a routerLink="/palestrantes" routerLinkActive="active">Palestrantes</a></li>
++      <li><a routerLink="/comunidades" routerLinkActive="active">Comunidades</a></li>
+     </ul>
+   </div>
+ 
+diff --git a/frontend/src/app/nav-menu/nav-menu.component.scss b/frontend/src/app/nav-menu/nav-menu.component.scss
+index b9058bf..35e2e05 100644
+--- a/frontend/src/app/nav-menu/nav-menu.component.scss
++++ b/frontend/src/app/nav-menu/nav-menu.component.scss
+@@ -22,7 +22,7 @@
+     right: -320px;
+     width: 320px;
+     height: 100vh;
+-    background: #010E9B;
++    background: var(--ab-azul);
+     color: #fff;
+     box-shadow: -4px 0 16px rgba(0, 0, 0, .4);
+     transition: right .28s ease;
+@@ -91,7 +91,13 @@
+ .nav-panel a, .nav-bar a {
+     color: #FFFFFF;
+     text-decoration: none;
+-    font-weight: 500
++    font-weight: 500;
++    transition: color .2s ease-in-out
++}
++
++.nav-panel a:hover, .nav-bar a:hover,
++.nav-panel a.active, .nav-bar a.active {
++    color: var(--ab-verde);
+ }
+ 
+ .nav-panel .response-menu {
+diff --git a/frontend/src/app/program/program.component.html b/frontend/src/app/program/program.component.html
+index 0367772..fb5fdca 100644
+--- a/frontend/src/app/program/program.component.html
++++ b/frontend/src/app/program/program.component.html
+@@ -92,12 +92,12 @@
+                 <ul class="actions special">
+                     <li>
+                         <div class="button primary"
+-                            [ngStyle]="{'background-color': currentDay === 12 ? '#147332' : '#063676'}"
++                            [ngStyle]="{'background-color': currentDay === 12 ? 'var(--ab-azul)' : 'var(--ab-azul-escuro)'}"
+                             (click)="setDay(12)">Dia 12</div>
+                     </li>
+                     <li>
+                         <div class="button primary"
+-                            [ngStyle]="{'background-color': currentDay === 13 ? '#147332' : '#063676'}"
++                            [ngStyle]="{'background-color': currentDay === 13 ? 'var(--ab-azul)' : 'var(--ab-azul-escuro)'}"
+                             (click)="setDay(13)">Dia 13</div>
+                     </li>
+                 </ul>
+@@ -308,7 +308,7 @@
+                             <td></td>
+                             <td>
+                                 <div class="activity full-space default card-program"
+-                                    style="background-color: #063676;">
++                                    style="background-color: var(--ab-azul);">
+                                     <div>
+                                         <p class="keynote-program">Arena Comunidades</p>
+                                     </div>
+@@ -577,7 +577,7 @@
+                             <td></td>
+                             <td>
+                                 <div class="activity full-space default card-program"
+-                                    style="background-color: #063676;">
++                                    style="background-color: var(--ab-azul);">
+                                     <div>
+                                         <p class="keynote-program">Arena Comunidades</p>
+                                     </div>
+diff --git a/frontend/src/app/program/program.component.scss b/frontend/src/app/program/program.component.scss
+index b45833d..5b8da77 100644
+--- a/frontend/src/app/program/program.component.scss
++++ b/frontend/src/app/program/program.component.scss
+@@ -24,10 +24,10 @@ $color-bg-interval: rgba(0, 0, 0, 0.075);
+ $trilha-raizes: #147332;
+ $trilha-lideranca: #FFA505;
+ $trilha-executivo: #D75413;
+-$trilha-metrica: #004AAD;
++$trilha-metrica: var(--ab-azul);
+ $trilha-cliente: #2D87FF;
+ $trilha-futuro: #43AC4B;
+-$default: #063676;
++$default: var(--ab-azul);
+ 
+ /* 
+ ===================================================
+@@ -123,7 +123,7 @@ PROGRAMAÇÃO V2
+             }
+ 
+             &.keynote {
+-                background-color: $trilha-raizes !important;
++                background-color: $default !important;
+ 
+                 p {
+                     font-size: 32px !important;
+@@ -182,7 +182,7 @@ PROGRAMAÇÃO V2
+ }
+ 
+ .hastag-speakers.tecnologia {
+-    background-color: #004AAD !important;
++    background-color: var(--ab-azul) !important;
+ }
+ 
+ .hastag-speakers.produto {
+@@ -564,8 +564,8 @@ ul.icons li .icon {
+     transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+     background-color: transparent;
+     border-radius: 100%;
+-    box-shadow: inset 0 0 0 1px #010E9B;
+-    color: #010E9B;
++    box-shadow: inset 0 0 0 1px var(--ab-azul);
++    color: var(--ab-azul);
+     display: block;
+     font-size: 1.25rem;
+     font-weight: 400;
+diff --git a/frontend/src/app/speaker/speaker.component.scss b/frontend/src/app/speaker/speaker.component.scss
+index bbbf87f..8995d07 100644
+--- a/frontend/src/app/speaker/speaker.component.scss
++++ b/frontend/src/app/speaker/speaker.component.scss
+@@ -24,10 +24,10 @@ $color-bg-interval: rgba(0, 0, 0, 0.075);
+ $trilha-raizes: #147332;
+ $trilha-lideranca: #FFA505;
+ $trilha-executivo: #D75413;
+-$trilha-metrica: #004AAD;
++$trilha-metrica: var(--ab-azul);
+ $trilha-cliente: #2D87FF;
+ $trilha-futuro: #43AC4B;
+-$default: #063676;
++$default: var(--ab-azul);
+ 
+ /* 
+ ===================================================
+@@ -123,7 +123,7 @@ PROGRAMAÇÃO V2
+             }
+ 
+             &.keynote {
+-                background-color: $trilha-raizes !important;
++                background-color: $default !important;
+ 
+                 p {
+                     font-size: 32px !important;
+@@ -483,8 +483,8 @@ ul.icons li .icon {
+     transition: background-color 0.2s ease-in-out, border-color 0.2s ease-in-out, color 0.2s ease-in-out;
+     background-color: transparent;
+     border-radius: 100%;
+-    box-shadow: inset 0 0 0 1px #010E9B;
+-    color: #010E9B;
++    box-shadow: inset 0 0 0 1px var(--ab-azul);
++    color: var(--ab-azul);
+     display: block;
+     font-size: 1.25rem;
+     font-weight: 400;
+diff --git a/frontend/src/app/ticket/ticket.component.html b/frontend/src/app/ticket/ticket.component.html
+index 24f4429..228e45c 100644
+--- a/frontend/src/app/ticket/ticket.component.html
++++ b/frontend/src/app/ticket/ticket.component.html
+@@ -1,6 +1,6 @@
+ <section id="banner">
+   <div class="back-banner" style="
+-  background-color: #00008b;
++  background-color: var(--ab-azul);
+   display: block;
+   position: absolute;
+   width: 100%;
+diff --git a/frontend/src/app/ticket/ticket.component.scss b/frontend/src/app/ticket/ticket.component.scss
+index 124fbfb..a7d196c 100644
+--- a/frontend/src/app/ticket/ticket.component.scss
++++ b/frontend/src/app/ticket/ticket.component.scss
+@@ -43,7 +43,7 @@
+ .heading {
+     font-size: 1.5em;
+     margin-bottom: 12px;
+-    color: #010E9B;
++    color: var(--ab-azul);
+ }
+ 
+  #protocolos .spotlights > * {
+diff --git a/frontend/src/styles.css b/frontend/src/styles.css
+index 38490c1..0b84013 100644
+--- a/frontend/src/styles.css
++++ b/frontend/src/styles.css
+@@ -1,8 +1,13 @@
+ 
+ 
+ :root {
++    /* Identidade visual Agile Brazil 2026 */
++    --ab-azul: #2F1CE8;
++    --ab-verde: #27D367;
++    --ab-azul-escuro: #010E9B;
++
+     --bg: #ffffff;
+-    --primary: #010E9B;
++    --primary: var(--ab-azul);
+     /* deep blue */
+     --accent: #dd0031;
+     /* red accent */
+@@ -90,7 +95,7 @@ h2 {
+ 
+ 
+ .button.primary {
+-    background-color: #010E9B;
++    background-color: var(--ab-azul);
+     box-shadow: none;
+     color: #ffffff !important;
+ }

@@ -10,18 +10,18 @@ declare var RDStationForms: any;
 })
 export class HomeComponent implements OnInit, OnDestroy {
   images: string[] = [
-    '/2026/assets/images/hotel/img_1.jpg',
-    '/2026/assets/images/hotel/img_2.jpg',
-    '/2026/assets/images/hotel/img_3.jpg',
-    '/2026/assets/images/hotel/img_4.jpg',
-    '/2026/assets/images/hotel/img_5.jpg',
-    '/2026/assets/images/hotel/img_6.jpg',
-    '/2026/assets/images/hotel/img_7.JPG',
-    '/2026/assets/images/hotel/img_8.jpg',
-    '/2026/assets/images/hotel/img_9.jpg',
-    '/2026/assets/images/hotel/img_10.jpg',
-    '/2026/assets/images/hotel/img_11.jpg',
-    '/2026/assets/images/hotel/img_12.jpg'
+    'assets/images/hotel/img_1.jpg',
+    'assets/images/hotel/img_2.jpg',
+    'assets/images/hotel/img_3.jpg',
+    'assets/images/hotel/img_4.jpg',
+    'assets/images/hotel/img_5.jpg',
+    'assets/images/hotel/img_6.jpg',
+    'assets/images/hotel/img_7.JPG',
+    'assets/images/hotel/img_8.jpg',
+    'assets/images/hotel/img_9.jpg',
+    'assets/images/hotel/img_10.jpg',
+    'assets/images/hotel/img_11.jpg',
+    'assets/images/hotel/img_12.jpg'
   ];
 
   keynotes = [
@@ -29,7 +29,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       name: 'Annelise Gripp',
       function: 'Instrutora e Mentora na LACE Consultoria LTDA',
       description: 'Uma profissional que é referência em Agilidade, Transformação Digital e Liderança no Brasil. Ao longo dos seus 31 anos de carreira atuou em várias empresas com tecnologia, pessoas e produtos, em diferentes posições; de Agile Coach a Delivery Leader. Hoje trabalha como Consultora, Instrutora e Mentora na LACE Consultoria LTDA. Além disso, nossa palestrante possui um trabalho forte com as comunidades nacionais liderando Rio Agile, Agile Tour, entre outros. Possui certificações nacionais e internacionais tanto na área de agilidade, liderança e projetos. Também é reconhecida no mercado nacional pela disseminação da cultura Agile e na formação de pessoas, quanto a carreira e liderança.',
-      imageUrl: '/2026/assets/images/annelise_gripp.jpg',
+      imageUrl: 'assets/images/annelise_gripp.jpg',
       instagram: 'https://www.instagram.com/annelisegripp/',
       linkedin: 'https://www.linkedin.com/in/annelisegripp/',
       facebook: 'https://www.facebook.com/annelise.gripp'
@@ -38,7 +38,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       name: 'Rodrigo de Toledo',
       function: 'Co-Founder e trainer K21',
       description: 'Um profissional, instrutor e coach apaixonado e experiente na área de metodologias ágeis, com mais de 15 anos de atuação com Scrum, Kanban e outros métodos ágeis. Ele é fundador, consultor e instrutor da K21 e da Nower, auxiliando organizações a alcançar agilidade, inovação e satisfação do cliente por meio de serviços de treinamento, coaching e consultoria. Rodrigo também é Certified Scrum Trainer, instrutor de Kanban credenciado, facilitador de Management 3.0 e possui doutorado em computação gráfica pelo INRIA, na França. Ele já capacitou mais de 10.000 profissionais em competências de produto, agilidade, gestão e liderança, no Brasil, nos EUA e na Europa. Liderou transformações e expansões ágeis em diversos setores, como governo, mercado financeiro e startups. Além disso, organizou e palestrou em diversos eventos ágeis nacionais e internacionais, compartilhando seu conhecimento e suas perspectivas com a comunidade.',
-      imageUrl: '/2026/assets/images/rodrigo_de_toledo.png',
+      imageUrl: 'assets/images/rodrigo_de_toledo.png',
       instagram: 'https://www.instagram.com/rodrigo.detoledo/',
       linkedin: 'https://www.linkedin.com/in/rodrigodetoledo/',
       facebook: 'https://www.facebook.com/rodrigodetoledo'
@@ -47,7 +47,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       name: 'Manuel Pais',
       function: 'Keynote Speaker, Team Topologies (book & academy) co-author, Author of the Platform Manifesto, Fast Flow Thought Leader',
       description: 'Coautor do livro "Team Topologies" — uma obra que transformou o setor —, Manuel tem a missão de tornar o trabalho mais humano e as empresas mais valiosas para os clientes. Ele realiza palestras inspiradoras e compartilha ideias de referência sobre os princípios e padrões para o #fastflow, gerando impacto em toda a organização, desde executivos de alto escalão até as equipes operacionais. Manuel capacitou milhares de líderes do setor por meio de seus cursos e workshops e ajudou diversas organizações a trilhar o caminho para o fast flow com avaliações estratégicas e organizacionais diretas e pragmáticas. Ele vive em Madri, mas considera Lisboa o seu lar.',
-      imageUrl: '/2026/assets/images/manuel_pais.jpeg',
+      imageUrl: 'assets/images/manuel_pais.jpeg',
       instagram: 'https://www.instagram.com/manuel.team.topologies/',
       linkedin: 'https://www.linkedin.com/in/manuelpais/',
       twitter: 'https://x.com/manupaisable'
@@ -56,7 +56,7 @@ export class HomeComponent implements OnInit, OnDestroy {
       name: 'Adrielle Malaggi',
       function: 'Empresária,Palestrante,Influenciadora,Mentora, Arquiteta',
       description: 'Influencer digital , empresária , mentora, casada , cristã , e hoje quero te mostrar como o poder da influência nas redes sociais pode transformar vidas e negócios. Minha trajetória começou como modelo Miss, mas foi no mundo digital que descobri meu verdadeiro propósito. Enfrentei desafios profundos — estive na UTI, usei bolsa de colostomia e vi minha vida virar de cabeça para baixo. Mas escolhi não desistir. Transformei dor em força, e hoje lidero uma agência que conecta marcas a influenciadores, ajudando empresas a crescer através de conexões reais e estratégicas.',
-      imageUrl: '/2026/assets/images/adrielle_malaggi.png',
+      imageUrl: 'assets/images/adrielle_malaggi.png',
       instagram: 'https://www.instagram.com/adriellemalaggi/'
     }
   ];

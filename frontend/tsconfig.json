@@ -2,7 +2,7 @@
 {
   "compileOnSave": false,
   "compilerOptions": {
-    "baseUrl": "./2026/",
+    "baseUrl": "./agilebrazil-site-2026/",
     "outDir": "./dist/out-tsc",
     "sourceMap": true,
     "declaration": false,

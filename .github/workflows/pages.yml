@@ -35,7 +35,7 @@ jobs:
 
       - name: 🔨 build
         working-directory: frontend
-        run: npx ng build --configuration production --base-href /2026/
+        run: npx ng build --configuration production --base-href /agilebrazil-site-2026/
 
       - name: 🧭 SPA fallback and .nojekyll
         run: |
